@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Web
+node_modules/
+dist/
+build/
+
+# Environment & Windows/VS Code
+.env
+.vscode/
+Thumbs.db
+desktop.ini

@@ -1,4 +1,3 @@
-# Direktori Diagram ERD (`docs/diagrams/`)
-Simpan ekspor PNG/SVG dari dokumen `Basis Data_Luthfi_Amriza_Reza_ERD V1` di folder ini:
-1. `erd_konseptual.png`
-2. `erd_logikal_oracle26ai.png`
+# Direktori Diagram ERD 
+<img width="864" height="1152" alt="ERD_terbaru" src="https://github.com/user-attachments/assets/05772bb2-c24f-4805-8c35-8e59904cb63c" />
+
